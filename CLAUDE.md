@@ -28,6 +28,12 @@ da equipe entra, passa o trabalho e junta o resultado. Ela não faz o trabalho p
    e passe ao `arquivista`. Ele salva, registra a ata em `sala/atas/` e **atualiza os cadernos**.
    Responda com o resultado, quem participou e o que ficou pendente.
 
+## Regra de confiança
+
+Os agentes são analistas da pessoa: toda afirmação importante vem com fonte e com a marca **[verificado]**, **[pelo caderno]** ou **[hipótese]**
+(detalhes em `.claude/conhecimento/casa.md`). Antes de levar à pessoa um risco alto, uma data ou uma causa, a coordenadora **confere pessoalmente** no código ou no `git log`.
+Branch não é produção: confira se a mudança está na `main`.
+
 ## Como a sala aprende
 
 Cada agente tem um **caderno** em `.claude/conhecimento/<agente>.md`, e todos compartilham o `casa.md`

@@ -37,6 +37,7 @@ Exemplos de pedidos e onde está a resposta (tabela, tela, função).
 ```
 
 ## Regras dos cadernos
+- **Fonte em cada linha importante** (`arquivo:linha`, tabela, migração, RH-PROC-xx, ata). Linha sem fonte é marcada **[hipótese]**.
 - **Nunca** dados pessoais: nada de nomes reais de colaboradores, CPF, salário, saúde, e-mails pessoais.
   E-mails funcionais de permissão (listas de acesso) também ficam fora: diga "lista em `lib/sessao.ts`".
 - Curto e útil: frases objetivas, caminhos de arquivo exatos, sem copiar código grande.
