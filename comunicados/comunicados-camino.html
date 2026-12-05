@@ -112,6 +112,7 @@ details summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var
 .campos-grade { display: grid; gap: 14px; margin-top: 14px }
 details > summary { list-style-position: outside }
 .sum-grande { font-family: var(--f-display); font-weight: 800; font-size: 16px; color: var(--ink) }
+.barra-edicao[hidden] { display: none }
 .barra-edicao { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px }
 #email [contenteditable="true"], #p-assunto { outline: none; cursor: text; border-radius: 4px }
 #email [contenteditable="true"]:hover { box-shadow: 0 0 0 2px #E6007E33 }
@@ -301,6 +302,17 @@ details > summary { list-style-position: outside }
       corpo: 'Olá!\n\nPassando para lembrar: o prazo para enviar a **nota fiscal de {mes}** termina **amanhã, {prazo}**.\n\nSe você já enviou, pode desconsiderar este e-mail. Obrigado!',
       destaques: [['Prazo final', '{prazo}'], ['Como enviar', 'Pelo formulário de NF, no botão abaixo']],
       fecho: 'Algum problema para emitir? Responda este e-mail hoje que a gente ajuda.',
+      cta: 'Enviar minha NF', link: 'https://rh.caminoschool.com.br/notas-fiscais/enviar',
+      regimes: { 'PJ': true }
+    },
+    nfform: {
+      grupo: 'pj',
+      nome: 'NF só pelo formulário', etiqueta: 'Prestadores · Nota fiscal',
+      assunto: 'NF de {mes} só pelo formulário da Camino',
+      titulo: 'Neste mês, a NF é enviada só pelo formulário',
+      corpo: 'Olá!\n\nNeste mês, o recebimento da **nota fiscal referente a {mes}** será feito exclusivamente pelo **formulário da Camino**, no botão abaixo. Notas enviadas por e-mail ou por outros canais não poderão ser processadas.\n\nNotas enviadas **até {prazo}** ficam dentro do prazo deste mês.',
+      destaques: [['Como enviar', 'Só pelo formulário: rh.caminoschool.com.br/notas-fiscais/enviar'], ['Prazo', 'Até {prazo}'], ['Mudou de banco ou de conta?', 'Informe os novos dados bancários na descrição da própria NF']],
+      fecho: 'Ficou com alguma dúvida ou teve dificuldade para enviar? Responda este e-mail que a gente ajuda.',
       cta: 'Enviar minha NF', link: 'https://rh.caminoschool.com.br/notas-fiscais/enviar',
       regimes: { 'PJ': true }
     },
